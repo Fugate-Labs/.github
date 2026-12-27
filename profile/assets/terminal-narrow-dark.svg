@@ -1,0 +1,256 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="298" viewBox="0 0 480 298" role="img" aria-label="Fugate Labs engineering focus and public project directory.">
+<title>Fugate Labs engineering focus and public project directory.</title>
+<style>
+text { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; }
+.sk { font-size: 10px; font-weight: 600; }
+.ll { font-size: 7px; fill: #9198a1; }
+.s { font-size: 11px; fill: #9198a1; }
+.fv { font-size: 10px; fill: #e6edf3; }
+.lb { font-size: 9px; font-weight: 600; letter-spacing: 1px; }
+.v { font-size: 18px; font-weight: 600; fill: #e6edf3; }
+.d { font-size: 10px; font-weight: 600; }
+.n { font-size: 9px; fill: #9198a1; }
+.up { fill: #3fb950; } .dn { fill: #f85149; } .mu { fill: #9198a1; }
+.f { animation: flash 0.05s linear; }
+.r { animation: in .01s linear backwards; }
+.b { transform-box: fill-box; transform-origin: 50% 100%; animation: grow .55s cubic-bezier(.16,1,.3,1) backwards; }
+.b.now { animation: grow .55s cubic-bezier(.16,1,.3,1) backwards, breathe 1.6s cubic-bezier(.16,1,.3,1) 2.8s infinite alternate; }
+.lg { transform-box: fill-box; transform-origin: 0 50%; animation: slide .6s cubic-bezier(.16,1,.3,1) backwards; }
+@keyframes flash { from, to { opacity: 1; } }
+@keyframes in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes grow { from { transform: scaleY(0); } }
+@keyframes slide { from { transform: scaleX(0); } }
+@keyframes breathe { to { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x=".5" y=".5" width="479" height="297" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect x="1" y="1" width="478" height="30" rx="9" fill="#30363d" opacity=".45"/>
+<circle cx="20" cy="15" r="5" fill="#ff5f57"/>
+<circle cx="37" cy="15" r="5" fill="#febc2e"/>
+<circle cx="54" cy="15" r="5" fill="#28c840"/>
+<text class="f n" x="240" y="19" font-size="9" font-family="monospace" text-anchor="middle" fill="#9198a1" opacity="0" style="animation-delay:0.05s">*/3&gt;=E+7D&gt;&gt;&gt; 7</text>
+<text class="f n" x="240" y="19" font-size="9" font-family="monospace" text-anchor="middle" fill="#9198a1" opacity="0" style="animation-delay:0.10s">lD9BC9+$0E2A 3</text>
+<text class="f n" x="240" y="19" font-size="9" font-family="monospace" text-anchor="middle" fill="#9198a1" opacity="0" style="animation-delay:0.15s">la6/3/36+A95 A</text>
+<text class="f n" x="240" y="19" font-size="9" font-family="monospace" text-anchor="middle" fill="#9198a1" opacity="0" style="animation-delay:0.20s">labE3#/E81&gt;+ /</text>
+<text class="f n" x="240" y="19" font-size="9" font-family="monospace" text-anchor="middle" fill="#9198a1" opacity="0" style="animation-delay:0.25s">labsFDDE2%E# #</text>
+<text class="f n" x="240" y="19" font-size="9" font-family="monospace" text-anchor="middle" fill="#9198a1" opacity="0" style="animation-delay:0.30s">labs@8A%E#F8 &lt;</text>
+<text class="f n" x="240" y="19" font-size="9" font-family="monospace" text-anchor="middle" fill="#9198a1" opacity="0" style="animation-delay:0.35s">labs@f&lt;3FE*= 1</text>
+<text class="f n" x="240" y="19" font-size="9" font-family="monospace" text-anchor="middle" fill="#9198a1" opacity="0" style="animation-delay:0.40s">labs@fu93A0= #</text>
+<text class="f n" x="240" y="19" font-size="9" font-family="monospace" text-anchor="middle" fill="#9198a1" opacity="0" style="animation-delay:0.45s">labs@fug34+C 7</text>
+<text class="f n" x="240" y="19" font-size="9" font-family="monospace" text-anchor="middle" fill="#9198a1" opacity="0" style="animation-delay:0.50s">labs@fuga%AF 1</text>
+<text class="f n" x="240" y="19" font-size="9" font-family="monospace" text-anchor="middle" fill="#9198a1" opacity="0" style="animation-delay:0.55s">labs@fugat=0 1</text>
+<text class="f n" x="240" y="19" font-size="9" font-family="monospace" text-anchor="middle" fill="#9198a1" opacity="0" style="animation-delay:0.60s">labs@fugate/ 6</text>
+<text class="f n" x="240" y="19" font-size="9" font-family="monospace" text-anchor="middle" fill="#9198a1" opacity="0" style="animation-delay:0.65s">labs@fugate: *</text>
+<text class="f n" x="240" y="19" font-size="9" font-family="monospace" text-anchor="middle" fill="#9198a1" opacity="0" style="animation-delay:0.70s">labs@fugate: /</text>
+<text class="r n" x="240" y="19" font-size="9" font-family="monospace" text-anchor="middle" fill="#9198a1" style="animation-delay:0.75s">labs@fugate: ~</text>
+<text class="f sk" x="22" y="55" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.08s">5&gt;D0$&gt;&gt;691+5*&amp; C#/C *&lt;#984$%/%</text>
+<text class="f sk" x="22" y="55" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.12s">laF/A4455BBC13 +D%&lt; B9&gt;*A7+&amp;BB</text>
+<text class="f sk" x="22" y="55" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.18s">labs&amp;8CEA8AE%D &gt;635 34A*C$&gt;%/=</text>
+<text class="f sk" x="22" y="55" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.23s">labs@f/#&gt;44+&gt;4 8C8$ F%D25&lt;&lt;4FE</text>
+<text class="f sk" x="22" y="55" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.28s">labs@fugE&gt;&lt;2/8 12EE 9%6&amp;%$*+9F</text>
+<text class="f sk" x="22" y="55" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.33s">labs@fugat288&lt; /2A&amp; DA1&gt;%55/2B</text>
+<text class="f sk" x="22" y="55" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.38s">labs@fugate:CB 454E 7&gt;/1A2C&gt;63</text>
+<text class="f sk" x="22" y="55" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.43s">labs@fugate:~$ 5=*9 1=D3/E1&lt;C5</text>
+<text class="f sk" x="22" y="55" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.48s">labs@fugate:~$ sh+9 +1&gt;&amp;+*=%+#</text>
+<text class="f sk" x="22" y="55" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.53s">labs@fugate:~$ show 0C7+%&lt;$B+1</text>
+<text class="f sk" x="22" y="55" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.57s">labs@fugate:~$ show i8+2D4=6EB</text>
+<text class="f sk" x="22" y="55" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.62s">labs@fugate:~$ show intD49+93&amp;</text>
+<text class="f sk" x="22" y="55" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.68s">labs@fugate:~$ show inter7%F/B</text>
+<text class="f sk" x="22" y="55" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.73s">labs@fugate:~$ show interfa069</text>
+<text class="r sk" x="22" y="55" font-size="10" font-family="monospace" fill="#5794F2" style="animation-delay:0.78s">labs@fugate:~$ show interfaces</text>
+<text class="f sk" x="22" y="83" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.10s">13204=%/</text>
+<text class="f sk" x="22" y="83" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.15s">F9&lt;9+CE7</text>
+<text class="f sk" x="22" y="83" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.20s">m$974&gt;DD</text>
+<text class="f sk" x="22" y="83" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.25s">mA82$&gt;1&amp;</text>
+<text class="f sk" x="22" y="83" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.30s">meCF9A36</text>
+<text class="f sk" x="22" y="83" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.35s">me6CA77#</text>
+<text class="f sk" x="22" y="83" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.40s">mea&amp;45%D</text>
+<text class="f sk" x="22" y="83" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.45s">measB92#</text>
+<text class="f sk" x="22" y="83" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.50s">meas#&amp;&gt;#</text>
+<text class="f sk" x="22" y="83" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.55s">measu&gt;+A</text>
+<text class="f sk" x="22" y="83" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.60s">measuE06</text>
+<text class="f sk" x="22" y="83" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.65s">measur6&amp;</text>
+<text class="f sk" x="22" y="83" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.70s">measurEA</text>
+<text class="f sk" x="22" y="83" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.75s">measure9</text>
+<text class="r sk" x="22" y="83" font-size="10" font-family="monospace" fill="#B877D9" style="animation-delay:0.80s">measure0</text>
+<text class="f fv" x="111" y="83" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.12s">/=+%AF=&lt; A*D6/&amp;B74#B</text>
+<text class="f fv" x="111" y="83" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.17s">IFE*#B&lt;F &gt;7$3=9586=B</text>
+<text class="f fv" x="111" y="83" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.23s">InB&amp;=7$0 #%F/&lt;07296/</text>
+<text class="f fv" x="111" y="83" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.28s">Inte%E+&gt; 9B$&lt;0$4++29</text>
+<text class="f fv" x="111" y="83" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.33s">Inter&gt;F8 9&amp;++&lt;#/F84+</text>
+<text class="f fv" x="111" y="83" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.38s">Interne0 C%*8E53351$</text>
+<text class="f fv" x="111" y="83" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.43s">Internet F#05*72119F</text>
+<text class="f fv" x="111" y="83" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.48s">Internet m7%F8#9B2/0</text>
+<text class="f fv" x="111" y="83" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.53s">Internet me9CD*6+B&amp;*</text>
+<text class="f fv" x="111" y="83" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.57s">Internet mea0&amp;0#++*E</text>
+<text class="f fv" x="111" y="83" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.62s">Internet measu*B66&lt;=</text>
+<text class="f fv" x="111" y="83" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.68s">Internet measurB30%$</text>
+<text class="f fv" x="111" y="83" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.73s">Internet measurem7AD</text>
+<text class="f fv" x="111" y="83" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.78s">Internet measureme=&lt;</text>
+<text class="r fv" x="111" y="83" font-size="10" font-family="monospace" fill="#e6edf3" style="animation-delay:0.83s">Internet measurement</text>
+<text class="f s" x="111" y="100" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.15s">=*49 &gt;A53* 4 59D5*/ 56=&amp;B345BDD4$</text>
+<text class="f s" x="111" y="100" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.20s">RI77 4&gt;06F F &lt;&amp;E7EE B4&amp;CFE1577D7+</text>
+<text class="f s" x="111" y="100" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.25s">RIPE F%F*&gt; &lt; F8+&amp;#/ 7&amp;B#46D2=6BA*</text>
+<text class="f s" x="111" y="100" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.30s">RIPE AtD4+ 9 1&gt;1&amp;CD &gt;E7E1A9$$5D5&gt;</text>
+<text class="f s" x="111" y="100" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.35s">RIPE Atla1 2 %5#DA&amp; &gt;DEC$0&lt;9&amp;&amp;%2*</text>
+<text class="f s" x="111" y="100" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.40s">RIPE Atlas A #F/9D3 E8966FA0669+2</text>
+<text class="f s" x="111" y="100" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.45s">RIPE Atlas · p9CCDD A&lt;%13545#%9C9</text>
+<text class="f s" x="111" y="100" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.50s">RIPE Atlas · pub#F7 9A39%##3CA7C+</text>
+<text class="f s" x="111" y="100" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.55s">RIPE Atlas · publiE 1==9CB$A&gt;5%58</text>
+<text class="f s" x="111" y="100" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.60s">RIPE Atlas · public o%%A*C3*#5+2C</text>
+<text class="f s" x="111" y="100" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.65s">RIPE Atlas · public obsC9B&lt;A%4&amp;&lt;&lt;</text>
+<text class="f s" x="111" y="100" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.70s">RIPE Atlas · public obser7D7/17BE</text>
+<text class="f s" x="111" y="100" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.75s">RIPE Atlas · public observab#$2+1</text>
+<text class="f s" x="111" y="100" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.80s">RIPE Atlas · public observabil=$%</text>
+<text class="r s" x="111" y="100" font-size="11" font-family="monospace" fill="#9198a1" style="animation-delay:0.85s">RIPE Atlas · public observability</text>
+<text class="f sk" x="22" y="128" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.17s">5A76&gt;&gt;</text>
+<text class="f sk" x="22" y="128" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.22s">AB%FBA</text>
+<text class="f sk" x="22" y="128" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.28s">*&lt;&lt;FD&amp;</text>
+<text class="f sk" x="22" y="128" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.33s">cEB911</text>
+<text class="f sk" x="22" y="128" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.38s">c2=&gt;62</text>
+<text class="f sk" x="22" y="128" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.42s">cl2&amp;D4</text>
+<text class="f sk" x="22" y="128" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.48s">cl$ABB</text>
+<text class="f sk" x="22" y="128" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.53s">clo958</text>
+<text class="f sk" x="22" y="128" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.57s">clo39F</text>
+<text class="f sk" x="22" y="128" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.62s">clo62#</text>
+<text class="f sk" x="22" y="128" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.68s">clouD8</text>
+<text class="f sk" x="22" y="128" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.73s">clouAE</text>
+<text class="f sk" x="22" y="128" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.78s">cloud%</text>
+<text class="f sk" x="22" y="128" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.82s">cloud%</text>
+<text class="r sk" x="22" y="128" font-size="10" font-family="monospace" fill="#B877D9" style="animation-delay:0.88s">cloud0</text>
+<text class="f fv" x="111" y="128" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.20s">0=3FF /$&lt;F#&gt;D1&gt;5A</text>
+<text class="f fv" x="111" y="128" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.25s">C1978 9E&amp;6$2=+&gt;64</text>
+<text class="f fv" x="111" y="128" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.30s">Cl007 0&gt;&gt;8/&amp;%BB%6</text>
+<text class="f fv" x="111" y="128" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.35s">Clo1&amp; F61$C042528</text>
+<text class="f fv" x="111" y="128" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.40s">Clou1 &gt;D&lt;=009=242</text>
+<text class="f fv" x="111" y="128" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.45s">Cloud 03D=%7A&lt;3*$</text>
+<text class="f fv" x="111" y="128" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.50s">Cloud eF0$%&lt;66A%%</text>
+<text class="f fv" x="111" y="128" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.55s">Cloud en3&gt;BB#&gt;%F3</text>
+<text class="f fv" x="111" y="128" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.60s">Cloud eng8BD91+=&gt;</text>
+<text class="f fv" x="111" y="128" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.65s">Cloud engiC&lt;98*%4</text>
+<text class="f fv" x="111" y="128" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.70s">Cloud engine65A40</text>
+<text class="f fv" x="111" y="128" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.75s">Cloud enginee%A5D</text>
+<text class="f fv" x="111" y="128" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.80s">Cloud engineerD3&amp;</text>
+<text class="f fv" x="111" y="128" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.85s">Cloud engineeri//</text>
+<text class="r fv" x="111" y="128" font-size="10" font-family="monospace" fill="#e6edf3" style="animation-delay:0.90s">Cloud engineering</text>
+<text class="f s" x="111" y="145" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.23s">B%6/7&amp;&amp;93* 9803D8/+&gt;#907$</text>
+<text class="f s" x="111" y="145" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.28s">C=&lt;7$*&gt;840 7592F%51C&gt;C&lt;=/</text>
+<text class="f s" x="111" y="145" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.33s">Cos72678&amp;6 4BA22+B=B*44&gt;&gt;</text>
+<text class="f s" x="111" y="145" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.38s">Cost-79+&amp;% +&lt;++2/1B9&lt;#&amp;AD</text>
+<text class="f s" x="111" y="145" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.43s">Cost-aw&gt;5&lt; D=*D%FF1&gt;9+351</text>
+<text class="f s" x="111" y="145" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.48s">Cost-awa3+ 67=#6&amp;1CF020#&amp;</text>
+<text class="f s" x="111" y="145" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.53s">Cost-aware *60&gt;&lt;E$4&amp;4E&lt;B%</text>
+<text class="f s" x="111" y="145" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.58s">Cost-aware i$9#5&gt;8412&amp;+0E</text>
+<text class="f s" x="111" y="145" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.62s">Cost-aware inf&gt;E33&amp;7#5C0$</text>
+<text class="f s" x="111" y="145" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.68s">Cost-aware infra&gt;$12F*2C2</text>
+<text class="f s" x="111" y="145" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.73s">Cost-aware infras52D2A019</text>
+<text class="f s" x="111" y="145" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.78s">Cost-aware infrastrD&amp;ACD2</text>
+<text class="f s" x="111" y="145" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.83s">Cost-aware infrastruc801&gt;</text>
+<text class="f s" x="111" y="145" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.88s">Cost-aware infrastructu=8</text>
+<text class="r s" x="111" y="145" font-size="11" font-family="monospace" fill="#9198a1" style="animation-delay:0.93s">Cost-aware infrastructure</text>
+<text class="f sk" x="22" y="173" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.25s">*&lt;FBE</text>
+<text class="f sk" x="22" y="173" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.30s">&gt;#3+&gt;</text>
+<text class="f sk" x="22" y="173" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.35s">&amp;8+0&amp;</text>
+<text class="f sk" x="22" y="173" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.40s">aC7B8</text>
+<text class="f sk" x="22" y="173" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.45s">a++=*</text>
+<text class="f sk" x="22" y="173" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.50s">a+51#</text>
+<text class="f sk" x="22" y="173" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.55s">au22+</text>
+<text class="f sk" x="22" y="173" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.60s">auBF7</text>
+<text class="f sk" x="22" y="173" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.65s">au&lt;#=</text>
+<text class="f sk" x="22" y="173" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.70s">autE=</text>
+<text class="f sk" x="22" y="173" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.75s">aut#4</text>
+<text class="f sk" x="22" y="173" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.80s">autE=</text>
+<text class="f sk" x="22" y="173" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.85s">auto#</text>
+<text class="f sk" x="22" y="173" font-size="10" font-family="monospace" fill="#B877D9" opacity="0" style="animation-delay:0.90s">auto1</text>
+<text class="r sk" x="22" y="173" font-size="10" font-family="monospace" fill="#B877D9" style="animation-delay:0.95s">auto0</text>
+<text class="f fv" x="111" y="173" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.28s">C2&amp;*A&lt;82#1</text>
+<text class="f fv" x="111" y="173" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.33s">#80%8F+AC2</text>
+<text class="f fv" x="111" y="173" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.38s">A$/*$64#BB</text>
+<text class="f fv" x="111" y="173" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.43s">Au3&gt;%673F&gt;</text>
+<text class="f fv" x="111" y="173" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.48s">Au9&lt;$/4&amp;EB</text>
+<text class="f fv" x="111" y="173" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.53s">Aut0/&lt;2313</text>
+<text class="f fv" x="111" y="173" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.58s">Auto&amp;=$#8*</text>
+<text class="f fv" x="111" y="173" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.62s">AutomD4&gt;14</text>
+<text class="f fv" x="111" y="173" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.68s">Autom&lt;%0/F</text>
+<text class="f fv" x="111" y="173" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.73s">Automa+5=3</text>
+<text class="f fv" x="111" y="173" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.78s">Automat9B3</text>
+<text class="f fv" x="111" y="173" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.83s">Automat#$D</text>
+<text class="f fv" x="111" y="173" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.88s">Automati63</text>
+<text class="f fv" x="111" y="173" font-size="10" font-family="monospace" fill="#e6edf3" opacity="0" style="animation-delay:0.93s">Automatio4</text>
+<text class="r fv" x="111" y="173" font-size="10" font-family="monospace" fill="#e6edf3" style="animation-delay:0.98s">Automation</text>
+<text class="f s" x="111" y="190" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.30s">*#6ED&lt;A*8 C 3137&gt;%1&gt;D*7E&gt;B %/ 2##C</text>
+<text class="f s" x="111" y="190" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.35s">Wo2&amp;E&amp;&gt;*$ 7 #C&amp;#3&lt;5/+%#+E&lt; *E E6&amp;6</text>
+<text class="f s" x="111" y="190" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.40s">Work+5/=2 E F/144&amp;6*$6%97B 8= 9%81</text>
+<text class="f s" x="111" y="190" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.45s">Workflo$F C 3=69&gt;DCD51+5A% &gt;C 3=#%</text>
+<text class="f s" x="111" y="190" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.50s">Workflows = 4&amp;&lt;3=B0&lt;85=B47 43 093&amp;</text>
+<text class="f s" x="111" y="190" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.55s">Workflows · 83/DF22#&gt;306&gt;2 57 =#4D</text>
+<text class="f s" x="111" y="190" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.60s">Workflows · in#6/4&gt;8FF6C&amp;/ A0 &amp;+4F</text>
+<text class="f s" x="111" y="190" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.65s">Workflows · infra07A#AE0&amp;3 /&gt; 2&lt;&amp;4</text>
+<text class="f s" x="111" y="190" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.70s">Workflows · infrast99=58+1 C2 *D2&gt;</text>
+<text class="f s" x="111" y="190" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.75s">Workflows · infrastru=3$F9 CD C&lt;97</text>
+<text class="f s" x="111" y="190" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.80s">Workflows · infrastructu59 0C $0A4</text>
+<text class="f s" x="111" y="190" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.85s">Workflows · infrastructure 38 2&gt;$C</text>
+<text class="f s" x="111" y="190" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.90s">Workflows · infrastructure as %93B</text>
+<text class="f s" x="111" y="190" font-size="11" font-family="monospace" fill="#9198a1" opacity="0" style="animation-delay:0.95s">Workflows · infrastructure as c0$/</text>
+<text class="r s" x="111" y="190" font-size="11" font-family="monospace" fill="#9198a1" style="animation-delay:1.00s">Workflows · infrastructure as code</text>
+<text class="f sk" x="22" y="225" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.33s">19=2$C*+=&gt;=%D* += &lt;&gt;1C9684&lt;45=&amp;&lt;=</text>
+<text class="f sk" x="22" y="225" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.38s">la8%AB9/4+F7%$ 75 91EE%/%*D13FB19</text>
+<text class="f sk" x="22" y="225" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.43s">labsE/+&gt;&amp;3DF$$ F9 2F679%&lt;2#**#*78</text>
+<text class="f sk" x="22" y="225" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.48s">labs@fu=+F&amp;=$&gt; BD 18CAEAF%B*9883&amp;</text>
+<text class="f sk" x="22" y="225" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.53s">labs@fuga#1E7% 7$ 8BDB9%3*5AD+239</text>
+<text class="f sk" x="22" y="225" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.57s">labs@fugate%&gt;2 &lt;/ &lt;F4&gt;B*=F3*CC+21</text>
+<text class="f sk" x="22" y="225" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.62s">labs@fugate:~$ 2&lt; +0$4/2*A1A+031/</text>
+<text class="f sk" x="22" y="225" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.68s">labs@fugate:~$ lE B%%/F=4&lt;B&lt;2&lt;$B*</text>
+<text class="f sk" x="22" y="225" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.73s">labs@fugate:~$ ls %&lt;2F$=35$%39&amp;1F</text>
+<text class="f sk" x="22" y="225" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.78s">labs@fugate:~$ ls pub#&amp;+8%91+$99A</text>
+<text class="f sk" x="22" y="225" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.82s">labs@fugate:~$ ls publi4$CFF&lt;B&amp;&amp;&gt;</text>
+<text class="f sk" x="22" y="225" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.88s">labs@fugate:~$ ls public-85&gt;8#%C3</text>
+<text class="f sk" x="22" y="225" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.93s">labs@fugate:~$ ls public-pro&gt;&gt;3&gt;C</text>
+<text class="f sk" x="22" y="225" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.98s">labs@fugate:~$ ls public-projeF21</text>
+<text class="r sk" x="22" y="225" font-size="10" font-family="monospace" fill="#5794F2" style="animation-delay:1.03s">labs@fugate:~$ ls public-projects</text>
+<text class="f sk" x="22" y="250" font-size="10" font-family="monospace" fill="#FF9830" opacity="0" style="animation-delay:0.35s">%&lt;/896E6&amp;4&gt;0&lt;+4DF</text>
+<text class="f sk" x="22" y="250" font-size="10" font-family="monospace" fill="#FF9830" opacity="0" style="animation-delay:0.40s">r71&amp;F6&amp;7/&amp;C30%15A</text>
+<text class="f sk" x="22" y="250" font-size="10" font-family="monospace" fill="#FF9830" opacity="0" style="animation-delay:0.45s">ri++7*3%6AE*/2#%&lt;</text>
+<text class="f sk" x="22" y="250" font-size="10" font-family="monospace" fill="#FF9830" opacity="0" style="animation-delay:0.50s">rip&gt;75F#=*EA0+*6C</text>
+<text class="f sk" x="22" y="250" font-size="10" font-family="monospace" fill="#FF9830" opacity="0" style="animation-delay:0.55s">ripe56AD8=9FFEE37</text>
+<text class="f sk" x="22" y="250" font-size="10" font-family="monospace" fill="#FF9830" opacity="0" style="animation-delay:0.60s">ripe-a$D91&gt;C8&gt;395</text>
+<text class="f sk" x="22" y="250" font-size="10" font-family="monospace" fill="#FF9830" opacity="0" style="animation-delay:0.65s">ripe-atFD9B&gt;*=587</text>
+<text class="f sk" x="22" y="250" font-size="10" font-family="monospace" fill="#FF9830" opacity="0" style="animation-delay:0.70s">ripe-atl73&gt;&amp;9&amp;*F5</text>
+<text class="f sk" x="22" y="250" font-size="10" font-family="monospace" fill="#FF9830" opacity="0" style="animation-delay:0.75s">ripe-atla356780#$</text>
+<text class="f sk" x="22" y="250" font-size="10" font-family="monospace" fill="#FF9830" opacity="0" style="animation-delay:0.80s">ripe-atlas5&gt;/48*$</text>
+<text class="f sk" x="22" y="250" font-size="10" font-family="monospace" fill="#FF9830" opacity="0" style="animation-delay:0.85s">ripe-atlas-p%151A</text>
+<text class="f sk" x="22" y="250" font-size="10" font-family="monospace" fill="#FF9830" opacity="0" style="animation-delay:0.90s">ripe-atlas-pr5D77</text>
+<text class="f sk" x="22" y="250" font-size="10" font-family="monospace" fill="#FF9830" opacity="0" style="animation-delay:0.95s">ripe-atlas-pro=$&lt;</text>
+<text class="f sk" x="22" y="250" font-size="10" font-family="monospace" fill="#FF9830" opacity="0" style="animation-delay:1.00s">ripe-atlas-prob+&amp;</text>
+<text class="r sk" x="22" y="250" font-size="10" font-family="monospace" fill="#FF9830" style="animation-delay:1.05s">ripe-atlas-probes</text>
+<text class="f s" x="458" y="250" font-size="11" font-family="monospace" text-anchor="end" fill="#9198a1" opacity="0" style="animation-delay:0.38s">5&lt;5A15AF&gt;#</text>
+<text class="f s" x="458" y="250" font-size="11" font-family="monospace" text-anchor="end" fill="#9198a1" opacity="0" style="animation-delay:0.42s">EE52&amp;D6/=0</text>
+<text class="f s" x="458" y="250" font-size="11" font-family="monospace" text-anchor="end" fill="#9198a1" opacity="0" style="animation-delay:0.47s">T/#+F94=A$</text>
+<text class="f s" x="458" y="250" font-size="11" font-family="monospace" text-anchor="end" fill="#9198a1" opacity="0" style="animation-delay:0.53s">Ty65&amp;B$81A</text>
+<text class="f s" x="458" y="250" font-size="11" font-family="monospace" text-anchor="end" fill="#9198a1" opacity="0" style="animation-delay:0.57s">Ty0C*7B3&amp;&gt;</text>
+<text class="f s" x="458" y="250" font-size="11" font-family="monospace" text-anchor="end" fill="#9198a1" opacity="0" style="animation-delay:0.62s">Typ==C/==9</text>
+<text class="f s" x="458" y="250" font-size="11" font-family="monospace" text-anchor="end" fill="#9198a1" opacity="0" style="animation-delay:0.68s">Type&gt;0&gt;CF6</text>
+<text class="f s" x="458" y="250" font-size="11" font-family="monospace" text-anchor="end" fill="#9198a1" opacity="0" style="animation-delay:0.73s">TypeS022$&lt;</text>
+<text class="f s" x="458" y="250" font-size="11" font-family="monospace" text-anchor="end" fill="#9198a1" opacity="0" style="animation-delay:0.78s">TypeS+A#C+</text>
+<text class="f s" x="458" y="250" font-size="11" font-family="monospace" text-anchor="end" fill="#9198a1" opacity="0" style="animation-delay:0.82s">TypeSc&gt;48*</text>
+<text class="f s" x="458" y="250" font-size="11" font-family="monospace" text-anchor="end" fill="#9198a1" opacity="0" style="animation-delay:0.88s">TypeScr19*</text>
+<text class="f s" x="458" y="250" font-size="11" font-family="monospace" text-anchor="end" fill="#9198a1" opacity="0" style="animation-delay:0.93s">TypeScr7*$</text>
+<text class="f s" x="458" y="250" font-size="11" font-family="monospace" text-anchor="end" fill="#9198a1" opacity="0" style="animation-delay:0.98s">TypeScri&lt;C</text>
+<text class="f s" x="458" y="250" font-size="11" font-family="monospace" text-anchor="end" fill="#9198a1" opacity="0" style="animation-delay:1.02s">TypeScrip3</text>
+<text class="r s" x="458" y="250" font-size="11" font-family="monospace" text-anchor="end" fill="#9198a1" style="animation-delay:1.08s">TypeScript</text>
+<text class="f sk" x="22" y="279" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.40s">70D&lt;0&lt;#5A=&amp;+16 %</text>
+<text class="f sk" x="22" y="279" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.45s">l&gt;A9$6#7$&lt;F1/D 5</text>
+<text class="f sk" x="22" y="279" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.50s">la5A2D+5F0=5#F /</text>
+<text class="f sk" x="22" y="279" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.55s">lab9A+5713&amp;%$4 &gt;</text>
+<text class="f sk" x="22" y="279" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.60s">labs%1+/$&lt;E1&gt;A &amp;</text>
+<text class="f sk" x="22" y="279" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.65s">labs@%&lt;E8&lt;&amp;478 5</text>
+<text class="f sk" x="22" y="279" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.70s">labs@fC0/FDD+&amp; D</text>
+<text class="f sk" x="22" y="279" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.75s">labs@fug4/27A2 6</text>
+<text class="f sk" x="22" y="279" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.80s">labs@fuga$/9B2 %</text>
+<text class="f sk" x="22" y="279" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.85s">labs@fugat#59A *</text>
+<text class="f sk" x="22" y="279" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.90s">labs@fugate*%2 =</text>
+<text class="f sk" x="22" y="279" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:0.95s">labs@fugate:#= +</text>
+<text class="f sk" x="22" y="279" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:1.00s">labs@fugate:~0 $</text>
+<text class="f sk" x="22" y="279" font-size="10" font-family="monospace" fill="#5794F2" opacity="0" style="animation-delay:1.05s">labs@fugate:~$ 5</text>
+<text class="r sk" x="22" y="279" font-size="10" font-family="monospace" fill="#5794F2" style="animation-delay:1.10s">labs@fugate:~$ _</text>
+</svg>
