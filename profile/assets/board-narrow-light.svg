@@ -57,9 +57,9 @@ text { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Libera
 <rect class="b" x="370.80" y="284.00" width="11.53" height="2.00" rx="2" fill="#d0d7de" style="animation-delay:1.10s"/>
 <rect class="b" x="385.33" y="284.00" width="11.53" height="2.00" rx="2" fill="#d0d7de" style="animation-delay:1.12s"/>
 <rect class="b" x="399.87" y="284.00" width="11.53" height="2.00" rx="2" fill="#d0d7de" style="animation-delay:1.15s"/>
-<rect class="b" x="414.40" y="284.00" width="11.53" height="2.00" rx="2" fill="#d0d7de" style="animation-delay:1.18s"/>
+<rect class="b" x="414.40" y="232.00" width="11.53" height="54.00" rx="2" fill="#1F60C4" style="animation-delay:1.18s"/>
 <rect class="b" x="428.93" y="284.00" width="11.53" height="2.00" rx="2" fill="#d0d7de" style="animation-delay:1.20s"/>
-<rect class="b" x="443.47" y="232.00" width="11.53" height="54.00" rx="2" fill="#1F60C4" style="animation-delay:1.23s"/>
+<rect class="b" x="443.47" y="284.00" width="11.53" height="2.00" rx="2" fill="#d0d7de" style="animation-delay:1.23s"/>
 <circle cx="26" cy="352" r="3.5" fill="#1F60C4"/>
 <text class="f sk" x="22" y="28" font-size="10" font-family="monospace" fill="#1F60C4" opacity="0" style="animation-delay:0.05s">*#9%&amp;# 3&amp;5&amp;  8  #**=D6 204=C&gt;F4F</text>
 <text class="f sk" x="22" y="28" font-size="10" font-family="monospace" fill="#1F60C4" opacity="0" style="animation-delay:0.10s">FUC2E1 66C%  8  %&lt;=7/&lt; CD5*/FD87</text>
