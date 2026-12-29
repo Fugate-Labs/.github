@@ -56,8 +56,8 @@ text { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Libera
 <rect class="b" x="570.93" y="284.00" width="20.87" height="2.00" rx="2" fill="#d0d7de" style="animation-delay:1.08s"/>
 <rect class="b" x="594.80" y="284.00" width="20.87" height="2.00" rx="2" fill="#d0d7de" style="animation-delay:1.10s"/>
 <rect class="b" x="618.67" y="284.00" width="20.87" height="2.00" rx="2" fill="#d0d7de" style="animation-delay:1.12s"/>
-<rect class="b" x="642.53" y="284.00" width="20.87" height="2.00" rx="2" fill="#d0d7de" style="animation-delay:1.15s"/>
-<rect class="b" x="666.40" y="232.00" width="20.87" height="54.00" rx="2" fill="#1F60C4" style="animation-delay:1.18s"/>
+<rect class="b" x="642.53" y="232.00" width="20.87" height="54.00" rx="2" fill="#1F60C4" style="animation-delay:1.15s"/>
+<rect class="b" x="666.40" y="284.00" width="20.87" height="2.00" rx="2" fill="#d0d7de" style="animation-delay:1.18s"/>
 <rect class="b" x="690.27" y="284.00" width="20.87" height="2.00" rx="2" fill="#d0d7de" style="animation-delay:1.20s"/>
 <rect class="b" x="714.13" y="284.00" width="20.87" height="2.00" rx="2" fill="#d0d7de" style="animation-delay:1.23s"/>
 <circle cx="26" cy="352" r="3.5" fill="#1F60C4"/>
